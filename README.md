@@ -39,7 +39,7 @@ appears once the page has loaded and the cached page stays the same for everyone
 The site widget appears once you save its settings in the Kookee dashboard (**Site widget →
 Customize**) and the cached pages refresh: within `KOOKEE_REVALIDATE_SECONDS`, or right after a
 deploy. Once it shows, it loads its tabs and texts in the browser, so later changes to them show
-within about a minute.
+within about a minute. It also shows the surveys you launch on the dashboard's **Surveys** page, as a card above its button.
 
 Every post, changelog entry, help article and page has its title, description, canonical URL, Open
 Graph tags and schema.org JSON-LD, taken from the entry and its SEO fields; the lists have a title
@@ -99,7 +99,7 @@ are not affected. Only owners and admins can change the list.
 
 Anyone can copy the key from your pages. With it they can read your published content, add
 reactions, helpful votes and roadmap votes, search the help center, ask the AI assistant and send feedback
-through the widget. It cannot read drafts or change content.
+and survey answers through the widget. It cannot read drafts or change content.
 
 Allowed origins stop other sites' browsers, not scripts, which send no `Origin` header. If the key
 is abused, create a new one, set it as the `KOOKEE_API_KEY` secret (which deploys a new version),
