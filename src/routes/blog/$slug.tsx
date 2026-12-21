@@ -2,6 +2,7 @@ import { createFileRoute, getRouteApi, notFound } from '@tanstack/react-router';
 import { BlogPost } from '@kookee/react/blog';
 import { extractHeadings } from '@kookee/react/entry';
 import { Reactions, TrackedTableOfContents } from '@kookee/react/entry/client';
+import { EntryForms } from '@kookee/react/forms';
 import { renderLink } from '../../components/link';
 import { getBlogPost } from '../../lib/kookee';
 import { getPath } from '../../lib/paths';
@@ -26,7 +27,9 @@ function BlogPostPage() {
   return (
     <div className="site-container site-article-layout">
       <article className="site-article">
-        <BlogPost post={post} renderLink={renderLink} />
+        <EntryForms config={apiKey ? { apiKey } : null} locale={post.locale}>
+          <BlogPost post={post} renderLink={renderLink} />
+        </EntryForms>
         <Reactions entryId={post.id} reactions={post.reactions} config={apiKey ? { apiKey } : null} />
       </article>
       <aside className="site-aside">

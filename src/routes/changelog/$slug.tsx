@@ -1,6 +1,7 @@
 import { createFileRoute, getRouteApi, notFound } from '@tanstack/react-router';
 import { ChangelogArticle } from '@kookee/react/changelog';
 import { Reactions } from '@kookee/react/entry/client';
+import { EntryForms } from '@kookee/react/forms';
 import { getChangelogEntry } from '../../lib/kookee';
 import { getPath } from '../../lib/paths';
 import { entryHead, siteFrom } from '../../lib/seo';
@@ -24,7 +25,9 @@ function ChangelogEntryPage() {
   return (
     <div className="site-container site-narrow">
       <article className="site-article">
-        <ChangelogArticle entry={entry} showLink />
+        <EntryForms config={apiKey ? { apiKey } : null} locale={entry.locale}>
+          <ChangelogArticle entry={entry} showLink />
+        </EntryForms>
         <Reactions entryId={entry.id} reactions={entry.reactions} config={apiKey ? { apiKey } : null} />
       </article>
     </div>

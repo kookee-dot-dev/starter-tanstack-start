@@ -41,6 +41,10 @@ Customize**) and the cached pages refresh: within `KOOKEE_REVALIDATE_SECONDS`, o
 deploy. Once it shows, it loads its tabs and texts in the browser, so later changes to them show
 within about a minute. It also shows the surveys you launch on the dashboard's **Surveys** page, as a card above its button.
 
+A form that you add to a post, a changelog entry, a help article or a page with the **Form**
+block of the Kookee editor shows in its place, and visitors send it from there. The answers come
+to the form's **Submissions** tab in Kookee.
+
 Every post, changelog entry, help article and page has its title, description, canonical URL, Open
 Graph tags and schema.org JSON-LD, taken from the entry and its SEO fields; the lists have a title
 and a canonical URL.
